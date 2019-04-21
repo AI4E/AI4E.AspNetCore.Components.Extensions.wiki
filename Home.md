@@ -5,16 +5,15 @@ For installation and usage instructions see the repsective project description.
 
 ## AI4E.AspNetCore.Components.Routing
 This is a fork of the built-in Asp.Net Core Razor Components routing system that makes available a base class ExtensibleRouter to implement custom routers on top of it. There are also router implementations that can be used directly.
-* [Installation and usage]()
-* [Implementing a custom router]()
+* [Installation and usage](https://github.com/AI4E/AI4E.AspNetCore.Components.Extensions/wiki/AI4E.AspNetCore.Components.Routing#install-and-usage)
+* [Implementing a custom router](https://github.com/AI4E/AI4E.AspNetCore.Components.Extensions/wiki/AI4E.AspNetCore.Components.Routing#implementing-a-custom-router)
 
 ## AI4E.AspNetCore.Blazor.Logging
 AI4E.AspNetCore.Blazor.Logging contains a console logger for client-side blazor projects.
-* [Installation and usage]()
+* [Installation and usage](https://github.com/AI4E/AI4E.AspNetCore.Components.Extensions/wiki/AI4E.AspNetCore.Blazor.Logging)
 
 ## AI4E.AspNetCore.Components.Extensibility
 The project provides extensions and utilities for Asp.Net Core Razor component based projects to be split into modules/plugins. It implements a custom router that is able to update its route table when the set of installed modules change. Additionally there is a concept called view extensions that can extend existing components with additional content, for example to render nav-menu entries or extend the edit form for an entity in a modular (microservice oriented) way.
-* [Module installation]()
-* [Installation]()
-* [Integration in the module host]()
-* [View extensions]()
+* [Module installation](https://github.com/AI4E/AI4E.AspNetCore.Components.Extensions/wiki/AI4E.AspNetCore.Components.Extensibility#module-installation)
+* [Installation](https://github.com/AI4E/AI4E.AspNetCore.Components.Extensions/wiki/AI4E.AspNetCore.Components.Extensibility#installation)
+* [View extensions](https://github.com/AI4E/AI4E.AspNetCore.Components.Extensions/wiki/AI4E.AspNetCore.Components.Extensibility#view-extensions)
