@@ -1,4 +1,3 @@
-# AI4E.AspNetCore.Blazor.Logging
 AI4E.AspNetCore.Blazor.Logging contains a console logger for client-side blazor projects. 
 
 Install the nuget package via the Visual studio GUI or 
