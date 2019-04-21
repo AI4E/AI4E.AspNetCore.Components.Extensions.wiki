@@ -2,7 +2,7 @@
 
 [**Components.Routing**](https://github.com/AI4E/AI4E.AspNetCore.Components.Extensions/wiki/AI4E.AspNetCore.Components.Routing)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Installation and usage](https://github.com/AI4E/AI4E.AspNetCore.Components.Extensions/wiki/AI4E.AspNetCore.Components.Routing#install-and-usage)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Implementing a custom router](https://github.com/AI4E/AI4E.AspNetCore.Components.Extensions/wiki/AI4E.AspNetCore.Components.Routing#implementing-a-custom-router)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Custom router implementation](https://github.com/AI4E/AI4E.AspNetCore.Components.Extensions/wiki/AI4E.AspNetCore.Components.Routing#implementing-a-custom-router)  
 
 [**Blazor.Logging**](https://github.com/AI4E/AI4E.AspNetCore.Components.Extensions/wiki/AI4E.AspNetCore.Blazor.Logging)  
 
