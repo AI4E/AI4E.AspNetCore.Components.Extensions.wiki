@@ -1,4 +1,3 @@
-# AI4E.AspNetCore.Components.Routing
 This is a fork of the built-in Asp.Net Core Razor Components routing system that makes available a base class `ExtensibleRouter` to implement custom routers on top of it. There are also router implementations that can be used directly.
 
 ## Install and usage
