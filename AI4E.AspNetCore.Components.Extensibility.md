@@ -34,7 +34,7 @@ public void ConfigureServices(IServiceCollection services)
 }
 ```
 
-A default implementation of the `IAssemblySource` interface can be found on the [sample project](https://github.com/AI4E/AI4E.AspNetCore.Components.Extensions/blob/master/samples/Routing.ModularRouterSample/Routing.ModularRouterSample/Services/AssemblyManager.cs).
+As default implementation of the `IAssemblySource` interface the [AssemblyManager](https://github.com/AI4E/AI4E.AspNetCore.Components.Extensions/blob/master/src/AI4E.AspNetCore.Components.Extensibility/Extensibility/AssemblyManager.cs) can be used.
 
 # View extensions
 A view extension consists of three parts.
